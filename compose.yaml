@@ -1,0 +1,10 @@
+services:
+  app:
+    image: galierie/xv6-riscv-env:latest
+    container_name: xv6-env
+    volumes:
+      - ./:/home/xv6env
+    ports:
+      - 14000:14000
+    tty: true
+    stdin_open: true
